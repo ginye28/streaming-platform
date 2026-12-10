@@ -64,7 +64,7 @@ OBS 도 PC 설치도 없이, 웹의 "방송하기"에서 화면 공유나 카메
 ## Evidence on Hand
 
 - 운영 주소: 웹 https://sp-web.vercel.app, API https://sp-api-5mal.onrender.com, 저장소 https://github.com/ginye28/streaming-platform
-- 백엔드 테스트 269개 통과, 로컬 RTMP→HLS→다시보기 확인, 토스 테스트 결제창 확인, 운영에서 브라우저 방송과 OBS 방송 확인 (`docs/08-handoff.md`).
+- 백엔드 테스트 386개 통과, 로컬 RTMP→HLS→다시보기 확인, 토스 테스트 결제창 확인, 운영에서 브라우저 방송과 OBS 방송 확인 (`docs/08-handoff.md`).
 - 요구사항, ERD, API, 아키텍처, 배포 문서가 `docs/` 에 있다.
 - **없는 것**: 운영 사이트에 방송·영상이 하나도 없다. 실제 콘텐츠, 시청자 수, 후기, 제휴가 없으므로 지어내지 않는다. 데모용 콘텐츠는 반드시 데모임을 드러낸다. 브라우저 방송의 소리 전달과 운영 결제 승인은 아직 확인하지 못했다.
 
